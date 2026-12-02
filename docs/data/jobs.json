@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-01T15:08:09",
-  "count": 155,
+  "updated_at": "2026-12-02T20:50:49",
+  "count": 156,
   "jobs": [
+    {
+      "id": "job_f0b48a940bc7d221",
+      "company": "네이버",
+      "title": "[NAVER WEBTOON] [네이버웹툰] IFRS 별도회계 담당 (경력)",
+      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005784",
+      "posted_date": "2026-12-02T10:00:00",
+      "end_date": "2026-12-13T23:59:00"
+    },
     {
       "id": "job_d4430de1d3b330e4",
       "company": "삼성",
