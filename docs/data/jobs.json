@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-04T00:29:52",
-  "count": 156,
+  "updated_at": "2026-12-05T06:51:54",
+  "count": 157,
   "jobs": [
+    {
+      "id": "job_4b32403be327d86f",
+      "company": "LG",
+      "title": "[비즈테크아이] 경영관리실 재무/지원팀 신입 인턴(정규직 전환형) 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002484",
+      "posted_date": "2026-12-05T06:51:41",
+      "end_date": "2026-12-31T18:00:00"
+    },
     {
       "id": "job_f0b48a940bc7d221",
       "company": "네이버",
