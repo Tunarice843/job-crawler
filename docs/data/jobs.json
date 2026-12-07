@@ -1,7 +1,31 @@
 {
-  "updated_at": "2026-12-06T06:39:51",
-  "count": 157,
+  "updated_at": "2026-12-07T07:09:44",
+  "count": 160,
   "jobs": [
+    {
+      "id": "job_c2fad75ba30c05b0",
+      "company": "한화",
+      "title": "[한화자산운용] 경력직 채용_재무팀",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
+      "posted_date": "2026-12-07T14:50:00",
+      "end_date": "2026-12-10T17:00:00"
+    },
+    {
+      "id": "job_03b702d8aa62de18",
+      "company": "LG",
+      "title": "[LG생활건강] [코카콜라음료] 경영기획 신입 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002481",
+      "posted_date": "2026-12-07T07:09:31",
+      "end_date": "2026-12-16T23:00:00"
+    },
+    {
+      "id": "job_25d25a230a4a4769",
+      "company": "LG",
+      "title": "[LG생활건강] [코카콜라음료] 기획관리/재경 경력직 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002485",
+      "posted_date": "2026-12-07T07:09:31",
+      "end_date": "2026-12-16T23:00:00"
+    },
     {
       "id": "job_4b32403be327d86f",
       "company": "LG",
