@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-07T07:09:44",
-  "count": 160,
+  "updated_at": "2026-12-08T10:24:17",
+  "count": 161,
   "jobs": [
+    {
+      "id": "job_7a7a7bec0223da80",
+      "company": "LG",
+      "title": "[비즈테크아이] 경영관리실 기획,구매,재무 모집 (경력/신입)",
+      "url": "https://careers.lg.com/apply/detail?id=1002493",
+      "posted_date": "2026-12-08T10:24:08",
+      "end_date": "2026-12-31T18:00:00"
+    },
     {
       "id": "job_c2fad75ba30c05b0",
       "company": "한화",
