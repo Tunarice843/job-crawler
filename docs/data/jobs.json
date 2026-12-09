@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-08T10:24:17",
-  "count": 161,
+  "updated_at": "2026-12-09T10:29:25",
+  "count": 162,
   "jobs": [
+    {
+      "id": "job_6fdfcae5ac19b9cd",
+      "company": "LG",
+      "title": "[LG유플러스] [Consumer부문] 강남영업추진팀 회계/정산 계약직 채용",
+      "url": "https://careers.lg.com/apply/detail?id=1002501",
+      "posted_date": "2026-12-09T10:29:10",
+      "end_date": "2026-12-13T23:00:00"
+    },
     {
       "id": "job_7a7a7bec0223da80",
       "company": "LG",
