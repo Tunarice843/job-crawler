@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-13T12:31:30",
-  "count": 162,
+  "updated_at": "2026-12-14T13:14:32",
+  "count": 163,
   "jobs": [
+    {
+      "id": "job_1c3fff8d1c92c035",
+      "company": "SK",
+      "title": "[SK square] [계약직]SK스퀘어 경영지원/서무 업무 담당자",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262721",
+      "posted_date": "2026-12-14T00:00:00",
+      "end_date": "2026-12-21T23:59:59"
+    },
     {
       "id": "job_6fdfcae5ac19b9cd",
       "company": "LG",
