@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-14T13:14:32",
-  "count": 163,
+  "updated_at": "2026-12-15T19:00:06",
+  "count": 164,
   "jobs": [
+    {
+      "id": "job_7a440430327ab358",
+      "company": "SK",
+      "title": "[SK square] SK스퀘어 회계 경력직 모집 공고",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262727",
+      "posted_date": "2026-12-15T00:00:00",
+      "end_date": "2026-12-29T23:59:59"
+    },
     {
       "id": "job_1c3fff8d1c92c035",
       "company": "SK",
