@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-18T04:39:56",
-  "count": 164,
+  "updated_at": "2026-12-19T04:32:00",
+  "count": 165,
   "jobs": [
+    {
+      "id": "job_7a430735ac0ede05",
+      "company": "SK",
+      "title": "[SK bioscience] Management Accounting(관리회계) 경력사원 채용",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262753",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2026-12-28T23:59:59"
+    },
     {
       "id": "job_7a440430327ab358",
       "company": "SK",
