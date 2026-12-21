@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-20T04:17:55",
-  "count": 165,
+  "updated_at": "2026-12-21T04:46:45",
+  "count": 167,
   "jobs": [
     {
       "id": "job_7a430735ac0ede05",
@@ -9,6 +9,22 @@
       "url": "https://www.skcareers.com/Recruit/Detail/R262753",
       "posted_date": "2026-12-18T00:00:00",
       "end_date": "2026-12-28T23:59:59"
+    },
+    {
+      "id": "job_7a7e2b56f03fca70",
+      "company": "SK",
+      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262763",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2027-01-28T23:59:59"
+    },
+    {
+      "id": "job_3b2cf31cde300c9a",
+      "company": "SK",
+      "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262764",
+      "posted_date": "2026-12-18T00:00:00",
+      "end_date": "2027-01-28T23:59:59"
     },
     {
       "id": "job_7a440430327ab358",
