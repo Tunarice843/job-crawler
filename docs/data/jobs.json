@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-21T04:46:45",
-  "count": 167,
+  "updated_at": "2026-12-22T06:00:43",
+  "count": 168,
   "jobs": [
+    {
+      "id": "job_334219dca1843736",
+      "company": "SK",
+      "title": "[SK bioscience] 재무회계 결산 지원 경력사원 채용",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262787",
+      "posted_date": "2026-12-22T00:00:00",
+      "end_date": "2027-01-04T23:59:59"
+    },
     {
       "id": "job_7a430735ac0ede05",
       "company": "SK",
