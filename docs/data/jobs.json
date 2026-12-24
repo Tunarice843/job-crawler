@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23T05:25:24",
-  "count": 168,
+  "updated_at": "2026-12-24T05:29:27",
+  "count": 169,
   "jobs": [
+    {
+      "id": "job_ac2ae262465494a5",
+      "company": "SK",
+      "title": "[SK square] SK스퀘어 경영기획 경력직 모집 공고",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262801",
+      "posted_date": "2026-12-23T00:00:00",
+      "end_date": "2027-01-06T23:59:59"
+    },
     {
       "id": "job_334219dca1843736",
       "company": "SK",
