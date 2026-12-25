@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-24T05:29:27",
-  "count": 169,
+  "updated_at": "2026-12-25T05:13:49",
+  "count": 170,
   "jobs": [
+    {
+      "id": "job_5e08b36f5490bc06",
+      "company": "SK",
+      "title": "[SK plasma] SK플라즈마 관리회계 경력 구성원 모집",
+      "url": "https://www.skcareers.com/Recruit/Detail/R262820",
+      "posted_date": "2026-12-24T00:00:00",
+      "end_date": "2027-01-03T23:59:59"
+    },
     {
       "id": "job_ac2ae262465494a5",
       "company": "SK",
