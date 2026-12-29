@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-28T05:29:35",
-  "count": 170,
+  "updated_at": "2026-12-29T06:31:40",
+  "count": 171,
   "jobs": [
+    {
+      "id": "job_4b9c9c7957b5b20d",
+      "company": "한화",
+      "title": "[한화세미텍] 재무 담당 채용 (대리급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+      "posted_date": "2026-12-29T09:00:00",
+      "end_date": "2027-01-11T23:59:00"
+    },
     {
       "id": "job_5e08b36f5490bc06",
       "company": "SK",
