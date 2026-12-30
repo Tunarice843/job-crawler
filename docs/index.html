@@ -6,7 +6,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
     <title>채용공고 모니터링</title>
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261230">
 </head>
 <body>
     <!-- 헤더 -->
@@ -18,6 +18,9 @@
 
     <!-- 메인 컨테이너 -->
     <div class="container">
+        <!-- 수집 실패 알림 (문제가 있을 때만 표시) -->
+        <div class="crawl-alert" id="crawlAlert" role="alert" style="display: none;"></div>
+
         <!-- 통계 섹션 -->
         <div class="stats-section">
             <div class="stat-card">
@@ -81,6 +84,6 @@
         </div>
     </div>
 
-    <script src="js/main.js?v=20260603"></script>
+    <script src="js/main.js?v=20261230"></script>
 </body>
 </html>

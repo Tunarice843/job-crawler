@@ -24,7 +24,10 @@ jobs:
       - name: 의존성 설치
         run: pip install -r requirements.txt
 
+      # 일부 회사가 실패해도 나머지 결과는 저장해야 하므로 일단 계속 진행
       - name: 크롤러 실행
+        id: crawl
+        continue-on-error: true
         run: python -m crawler.run
 
       - name: 변경분 커밋 & 푸시
@@ -38,3 +41,10 @@ jobs:
             git commit -m "chore: 채용공고 자동 갱신 ($(date -u +'%Y-%m-%d %H:%M UTC'))"
             git push
           fi
+
+      # 실행을 '실패'로 끝내면 GitHub가 저장소 주인에게 메일로 알려줌
+      - name: 수집 실패 알림
+        if: steps.crawl.outcome == 'failure'
+        run: |
+          echo "::error::수집에 실패한 회사가 있습니다. '크롤러 실행' 단계의 로그를 확인하세요."
+          exit 1

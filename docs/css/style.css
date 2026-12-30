@@ -932,6 +932,25 @@ form {
     font-size: 14px;
 }
 
+/* 수집 실패 알림 */
+.crawl-alert {
+    background: #FFF1F0;
+    border-left: 4px solid var(--danger-color);
+    border-radius: 12px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    font-size: 14px;
+}
+
+.crawl-alert-title {
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.crawl-alert ul {
+    padding-left: 20px;
+}
+
 /* Empty State */
 .empty-state {
     text-align: center;

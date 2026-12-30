@@ -5,13 +5,13 @@
 - 목록 페이지가 무한스크롤(AJAX)로 동작 → 백엔드 API를 직접 호출
 - 목록 API: https://recruit.navercorp.com/rcrt/loadJobList.do
   (공개 엔드포인트, GET. firstIndex로 페이지네이션, 응답은 UTF-8 JSON)
-- 검색어 필터는 config.json 기준으로 crawl 시점에 적용
+- 검색어 필터·중복 제거·오류 처리는 run.py에서 공통으로 적용
 """
 
 import requests
 from datetime import datetime
 
-from .utils import matches_keywords, make_job_id
+from .utils import make_job_id
 
 COMPANY = "네이버"
 
@@ -21,9 +21,8 @@ PAGE_SIZE = 10  # 목록 API가 한 번에 반환하는 건수
 
 
 def crawl(config):
-    """네이버 채용 API를 호출해 검색어에 맞는 공고만 반환."""
+    """네이버 채용 API를 호출해 공고를 하나씩 내보냄 (해석 못 한 건은 None)."""
     print(f"\n🔍 {COMPANY} 크롤링 시작...")
-    jobs = []
 
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
@@ -35,49 +34,34 @@ def crawl(config):
 
     max_pages = config.get("max_pages", 5)
 
-    try:
-        for page in range(max_pages):
-            params = {
-                "annoId": "",
-                "sw": "",
-                "subJobCdArr": "",
-                "sysCompanyCdArr": "",
-                "empTypeCdArr": "",
-                "entTypeCdArr": "",
-                "workAreaCdArr": "",
-                "firstIndex": page * PAGE_SIZE,
-            }
+    for page in range(max_pages):
+        params = {
+            "annoId": "",
+            "sw": "",
+            "subJobCdArr": "",
+            "sysCompanyCdArr": "",
+            "empTypeCdArr": "",
+            "entTypeCdArr": "",
+            "workAreaCdArr": "",
+            "firstIndex": page * PAGE_SIZE,
+        }
 
-            response = requests.get(API_URL, headers=headers, params=params, timeout=15)
-            response.raise_for_status()
-            response.encoding = "utf-8"
-            data = response.json()
-            job_list = data.get("list") or []
+        response = requests.get(API_URL, headers=headers, params=params, timeout=15)
+        response.raise_for_status()
+        response.encoding = "utf-8"
+        data = response.json()
+        job_list = data.get("list") or []
 
-            if not job_list:
-                break
+        if not job_list:
+            break
 
-            for job in job_list:
-                parsed = _parse_job(job)
-                if parsed and matches_keywords(parsed["title"], config):
-                    jobs.append(parsed)
+        for job in job_list:
+            yield _parse_job(job)
 
-            # totalSize 기준 마지막 페이지면 중단
-            total = data.get("totalSize", 0)
-            if (page + 1) * PAGE_SIZE >= total:
-                break
-
-        # id 기준 중복 제거
-        unique = {j["id"]: j for j in jobs}
-        jobs = list(unique.values())
-        print(f"   📊 검색어 일치: {len(jobs)}개")
-
-    except requests.exceptions.RequestException as e:
-        print(f"   ❌ API 호출 실패: {e}")
-    except Exception as e:
-        print(f"   ❌ 크롤링 실패: {e}")
-
-    return jobs
+        # totalSize 기준 마지막 페이지면 중단
+        total = data.get("totalSize", 0)
+        if (page + 1) * PAGE_SIZE >= total:
+            break
 
 
 def _parse_job(job):
@@ -103,11 +87,12 @@ def _parse_job(job):
         end_date = None
 
     return {
-        "id": make_job_id(COMPANY, title),
+        "id": make_job_id(COMPANY, anno_id),
+        "source_id": str(anno_id),
         "company": COMPANY,
         "title": title,
         "url": job_url,
-        "posted_date": posted_date or datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
+        "posted_date": posted_date,
         "end_date": end_date,
     }
 

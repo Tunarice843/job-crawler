@@ -7,6 +7,7 @@
 const DATA_URL = 'data/jobs.json';
 const CHECKED_KEY = 'job_checked_items';
 const BOOKMARK_KEY = 'job_bookmarks';
+const STALE_HOURS = 48;   // 매일 수집되므로 이 시간이 넘으면 자동 수집이 멈춘 것으로 판단
 
 let allJobs = [];   // jobs.json 으로부터 로드된 전체 공고 (메모리 캐시)
 
@@ -133,6 +134,21 @@ function escapeHtml(str) {
         .replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
+// ---------- 수집 실패 알림 ----------
+function renderAlert(data) {
+    const messages = (data.failures || []).map(f => `<b>${escapeHtml(f.company)}</b>: ${escapeHtml(f.message)}`);
+
+    const elapsedHours = (Date.now() - new Date(data.updated_at)) / 3600000;
+    if (elapsedHours > STALE_HOURS) {
+        messages.unshift(`<b>자동 수집 중단</b>: ${Math.floor(elapsedHours / 24)}일째 갱신되지 않았습니다`);
+    }
+
+    const alertEl = document.getElementById('crawlAlert');
+    alertEl.style.display = messages.length ? 'block' : 'none';
+    alertEl.innerHTML = `<div class="crawl-alert-title">⚠️ 공고 수집에 문제가 있습니다</div>
+        <ul>${messages.map(m => `<li>${m}</li>`).join('')}</ul>`;
+}
+
 // ---------- 토글 (localStorage만 갱신, 서버 없음) ----------
 function toggleBookmark(jobId, event) {
     if (event) event.stopPropagation();
@@ -158,6 +174,7 @@ async function loadData() {
         allJobs.sort((a, b) => new Date(b.posted_date) - new Date(a.posted_date));
 
         document.getElementById('updatedAt').textContent = formatDateTime(data.updated_at);
+        renderAlert(data);
         render();
     } catch (e) {
         console.error('공고 로드 실패:', e);

@@ -3,21 +3,20 @@
 """
 SK 채용공고 크롤러 (JSON API 직접 호출)
 - 출처: https://www.skcareers.com/Recruit/GetRecruitList
-- 검색어 필터는 config.json 기준으로 crawl 시점에 적용
+- 검색어 필터·중복 제거·오류 처리는 run.py에서 공통으로 적용
 """
 
 import requests
 from datetime import datetime
 
-from .utils import matches_keywords, make_job_id
+from .utils import make_job_id
 
 COMPANY = "SK"
 
 
 def crawl(config):
-    """SK 채용 API를 호출해 검색어에 맞는 공고만 반환."""
+    """SK 채용 API를 호출해 공고를 하나씩 내보냄 (해석 못 한 건은 None)."""
     print(f"\n🔍 {COMPANY} 크롤링 시작...")
-    jobs = []
 
     url = "https://www.skcareers.com/Recruit/GetRecruitList"
     headers = {
@@ -30,42 +29,30 @@ def crawl(config):
 
     max_pages = config.get("max_pages", 5)
 
-    try:
-        for page in range(1, max_pages + 1):
-            data = {
-                "sort": "2",
-                "searchText": "",
-                "corpCode": "",
-                "jobRole": "0",
-                "page": str(page),
-                "startDt": "",
-                "endDt": "",
-            }
+    for page in range(1, max_pages + 1):
+        data = {
+            "sort": "2",
+            "searchText": "",
+            "corpCode": "",
+            "jobRole": "0",
+            "page": str(page),
+            "startDt": "",
+            "endDt": "",
+        }
 
-            response = requests.post(url, headers=headers, data=data, timeout=15)
-            response.raise_for_status()
-            result = response.json()
-            job_list = result.get("list", []) or result.get("List", [])
+        response = requests.post(url, headers=headers, data=data, timeout=15)
+        response.raise_for_status()
+        result = response.json()
+        job_list = result.get("list", []) or result.get("List", [])
 
-            if not job_list:
-                break
+        if not job_list:
+            break
 
-            for job in job_list:
-                parsed = _parse_job(job)
-                if parsed and matches_keywords(parsed["title"], config):
-                    jobs.append(parsed)
+        for job in job_list:
+            yield _parse_job(job)
 
-            if len(job_list) < 10:  # 마지막 페이지로 판단
-                break
-
-        print(f"   📊 검색어 일치: {len(jobs)}개")
-
-    except requests.exceptions.RequestException as e:
-        print(f"   ❌ API 호출 실패: {e}")
-    except Exception as e:
-        print(f"   ❌ 크롤링 실패: {e}")
-
-    return jobs
+        if len(job_list) < 10:  # 마지막 페이지로 판단
+            break
 
 
 def _parse_job(job):
@@ -105,11 +92,12 @@ def _parse_job(job):
     end_date = _parse_en_date(job.get("end") or "", end_of_day=True)
 
     return {
-        "id": make_job_id(COMPANY, title),
+        "id": make_job_id(COMPANY, recruit_no),
+        "source_id": recruit_no,
         "company": COMPANY,
         "title": title,
         "url": job_url,
-        "posted_date": posted_date or datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
+        "posted_date": posted_date,
         "end_date": end_date,
     }
 

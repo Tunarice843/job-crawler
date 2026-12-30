@@ -4,21 +4,20 @@
 LG 채용공고 크롤러 (JSON API 직접 호출)
 - 출처: https://api.careers.lg.com/rmk/job/retrieveJobNoticesList
 - 먼저 careers.lg.com/apply 를 방문해 세션 쿠키를 받은 뒤 API 호출
-- 검색어 필터는 config.json 기준으로 crawl 시점에 적용
+- 검색어 필터·중복 제거·오류 처리는 run.py에서 공통으로 적용
 """
 
 import requests
 from datetime import datetime
 
-from .utils import matches_keywords, make_job_id
+from .utils import make_job_id
 
 COMPANY = "LG"
 
 
 def crawl(config):
-    """LG 채용 API를 호출해 검색어에 맞는 공고만 반환."""
+    """LG 채용 API를 호출해 공고를 하나씩 내보냄 (해석 못 한 건은 None)."""
     print(f"\n🔍 {COMPANY} 크롤링 시작...")
-    jobs = []
 
     url = "https://api.careers.lg.com/rmk/job/retrieveJobNoticesList"
     headers = {
@@ -41,37 +40,20 @@ def crawl(config):
         "jobGroupList": [],
     }
 
-    try:
-        session = requests.Session()
-        # 세션 쿠키 획득용 사전 방문
-        session.get(
-            "https://careers.lg.com/apply",
-            headers={"User-Agent": headers["User-Agent"]},
-            timeout=10,
-        )
+    session = requests.Session()
+    # 세션 쿠키 획득용 사전 방문
+    session.get(
+        "https://careers.lg.com/apply",
+        headers={"User-Agent": headers["User-Agent"]},
+        timeout=10,
+    )
 
-        response = session.post(url, headers=headers, json=payload, timeout=15)
-        response.raise_for_status()
-        result = response.json()
+    response = session.post(url, headers=headers, json=payload, timeout=15)
+    response.raise_for_status()
+    result = response.json()
 
-        job_list = _extract_list(result)
-        if not job_list:
-            print("   ⚠️ 공고를 찾을 수 없습니다.")
-            return jobs
-
-        for job in job_list:
-            parsed = _parse_job(job)
-            if parsed and matches_keywords(parsed["title"], config):
-                jobs.append(parsed)
-
-        print(f"   📊 검색어 일치: {len(jobs)}개")
-
-    except requests.exceptions.RequestException as e:
-        print(f"   ❌ API 호출 실패: {e}")
-    except Exception as e:
-        print(f"   ❌ 크롤링 실패: {e}")
-
-    return jobs
+    for job in _extract_list(result):
+        yield _parse_job(job)
 
 
 def _extract_list(result):
@@ -116,11 +98,12 @@ def _parse_job(job):
     end_date = _parse_lg_date(job.get("recEndDateTime") or "")
 
     return {
-        "id": make_job_id(COMPANY, title),
+        "id": make_job_id(COMPANY, job_id),
+        "source_id": str(job_id),
         "company": COMPANY,
         "title": title,
         "url": job_url,
-        "posted_date": datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
+        "posted_date": None,  # API가 게시일을 주지 않음 → run.py가 최초 수집 시각으로 채움
         "end_date": end_date,
     }
 

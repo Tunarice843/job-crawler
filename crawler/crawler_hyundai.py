@@ -3,21 +3,19 @@
 """
 현대차 채용공고 크롤러 (JSON API 직접 호출, 페이지네이션 지원)
 - 출처: https://talent.hyundai.com/api/rec/AP-HM-FO-02700  (X-HKMC-SERVICE: HM)
-- 검색어 필터는 config.json 기준으로 crawl 시점에 적용
+- 검색어 필터·중복 제거·오류 처리는 run.py에서 공통으로 적용
 """
 
 import requests
-from datetime import datetime
 
-from .utils import matches_keywords, make_job_id
+from .utils import make_job_id
 
 COMPANY = "현대차"
 
 
 def crawl(config):
-    """현대차 채용 API를 호출해 검색어에 맞는 공고만 반환."""
+    """현대차 채용 API를 호출해 공고를 하나씩 내보냄 (해석 못 한 건은 None)."""
     print(f"\n🚗 {COMPANY} 크롤링 시작...")
-    jobs = []
 
     url = "https://talent.hyundai.com/api/rec/AP-HM-FO-02700"
     headers = {
@@ -31,48 +29,33 @@ def crawl(config):
 
     max_pages = config.get("max_pages", 5)
 
-    try:
-        for page in range(1, max_pages + 1):
-            params = {
-                "hgrCd": "1",
-                "lang": "ko",
-                "page": str(page),
-                "pageblock": "100",
-                "nfGubnC": "",
-                "tagArray": "",
-                "sortDataTagArray": "",
-                "areaDataTagArray": "",
-                "fieldDataTagArray": "",
-                "occupDataTagArray": "",
-                "intnsvYn": "",
-            }
+    for page in range(1, max_pages + 1):
+        params = {
+            "hgrCd": "1",
+            "lang": "ko",
+            "page": str(page),
+            "pageblock": "100",
+            "nfGubnC": "",
+            "tagArray": "",
+            "sortDataTagArray": "",
+            "areaDataTagArray": "",
+            "fieldDataTagArray": "",
+            "occupDataTagArray": "",
+            "intnsvYn": "",
+        }
 
-            response = requests.get(url, headers=headers, params=params, timeout=15)
-            response.raise_for_status()
-            job_list = _extract_list(response.json())
+        response = requests.get(url, headers=headers, params=params, timeout=15)
+        response.raise_for_status()
+        job_list = _extract_list(response.json())
 
-            if not job_list:
-                break
+        if not job_list:
+            break
 
-            for job in job_list:
-                parsed = _parse_job(job)
-                if parsed and matches_keywords(parsed["title"], config):
-                    jobs.append(parsed)
+        for job in job_list:
+            yield _parse_job(job)
 
-            if len(job_list) < 100:  # 마지막 페이지로 판단
-                break
-
-        # 같은 공고가 중복 노출될 수 있어 id로 정리
-        unique = {j["id"]: j for j in jobs}
-        jobs = list(unique.values())
-        print(f"   📊 검색어 일치: {len(jobs)}개")
-
-    except requests.exceptions.RequestException as e:
-        print(f"   ❌ API 호출 실패: {e}")
-    except Exception as e:
-        print(f"   ❌ 크롤링 실패: {e}")
-
-    return jobs
+        if len(job_list) < 100:  # 마지막 페이지로 판단
+            break
 
 
 def _extract_list(result):
@@ -128,7 +111,6 @@ def _parse_job(job):
         or _parse_compact_date(job.get("applyStartDt"))
         or _parse_compact_date(job.get("opsStaDt"))
         or _parse_compact_date(job.get("appDispStDt"))
-        or datetime.now().strftime("%Y-%m-%dT%H:%M:%S")
     )
     end_date = (
         _parse_compact_date(job.get("applyEndDt"), end_of_day=True)
@@ -138,7 +120,8 @@ def _parse_job(job):
     )
 
     return {
-        "id": make_job_id(COMPANY, title),
+        "id": make_job_id(COMPANY, f"{recu_yy}-{recu_type}-{recu_cls}"),
+        "source_id": f"{recu_yy}-{recu_type}-{recu_cls}",
         "company": COMPANY,
         "title": title,
         "url": job_url,

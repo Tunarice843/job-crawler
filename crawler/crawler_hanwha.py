@@ -5,13 +5,13 @@
 - 사이트가 Vue SPA로 개편되어 HTML 파싱 불가 → 백엔드 API 사용
 - 목록 API: https://hwadm.hanwhain.com/new-backend/portal/api/rcRecruit/search-rcrt
   (공개 엔드포인트, POST JSON. 프런트 axios baseURL이 hwadm 호스트)
-- 검색어 필터는 config.json 기준으로 crawl 시점에 적용
+- 검색어 필터·중복 제거·오류 처리는 run.py에서 공통으로 적용
 """
 
 import requests
 from datetime import datetime
 
-from .utils import matches_keywords, make_job_id
+from .utils import make_job_id
 
 COMPANY = "한화"
 
@@ -20,9 +20,8 @@ DETAIL_URL = "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq={}"
 
 
 def crawl(config):
-    """한화 채용 API를 호출해 검색어에 맞는 공고만 반환."""
+    """한화 채용 API를 호출해 공고를 하나씩 내보냄 (해석 못 한 건은 None)."""
     print(f"\n🔍 {COMPANY} 크롤링 시작...")
-    jobs = []
 
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36",
@@ -35,50 +34,35 @@ def crawl(config):
 
     max_pages = config.get("max_pages", 5)
 
-    try:
-        for page in range(max_pages):  # API는 0-base 페이지
-            params = {
-                "langCd": "KR",
-                "searchText": "",
-                "sdSeqList": None,   # 계열사 전체
-                "rtNrcrtYn": "",
-                "rtCarrYn": "",
-                "rtIntnYn": "",
-                "rtPermanentWorkYn": "",
-                "rtTempWorkYn": "",
-                "djSeqList": None,
-                "rjSeqList": None,
-                "page": page,
-                "size": 100,
-            }
+    for page in range(max_pages):  # API는 0-base 페이지
+        params = {
+            "langCd": "KR",
+            "searchText": "",
+            "sdSeqList": None,   # 계열사 전체
+            "rtNrcrtYn": "",
+            "rtCarrYn": "",
+            "rtIntnYn": "",
+            "rtPermanentWorkYn": "",
+            "rtTempWorkYn": "",
+            "djSeqList": None,
+            "rjSeqList": None,
+            "page": page,
+            "size": 100,
+        }
 
-            response = requests.post(API_URL, headers=headers, json=params, timeout=15)
-            response.raise_for_status()
-            data = response.json().get("data", {}) or {}
-            job_list = data.get("list") or []
+        response = requests.post(API_URL, headers=headers, json=params, timeout=15)
+        response.raise_for_status()
+        data = response.json().get("data", {}) or {}
+        job_list = data.get("list") or []
 
-            if not job_list:
-                break
+        if not job_list:
+            break
 
-            for job in job_list:
-                parsed = _parse_job(job)
-                if parsed and matches_keywords(parsed["title"], config):
-                    jobs.append(parsed)
+        for job in job_list:
+            yield _parse_job(job)
 
-            if not data.get("hasNext"):
-                break
-
-        # id 기준 중복 제거 (계열사 중복 노출 대비)
-        unique = {j["id"]: j for j in jobs}
-        jobs = list(unique.values())
-        print(f"   📊 검색어 일치: {len(jobs)}개")
-
-    except requests.exceptions.RequestException as e:
-        print(f"   ❌ API 호출 실패: {e}")
-    except Exception as e:
-        print(f"   ❌ 크롤링 실패: {e}")
-
-    return jobs
+        if not data.get("hasNext"):
+            break
 
 
 def _parse_job(job):
@@ -101,11 +85,12 @@ def _parse_job(job):
     end_date = _parse_dt(job.get("rtAcptEndDttm"))
 
     return {
-        "id": make_job_id(COMPANY, title),
+        "id": make_job_id(COMPANY, rt_seq),
+        "source_id": str(rt_seq),
         "company": COMPANY,
         "title": title,
         "url": job_url,
-        "posted_date": posted_date or datetime.now().strftime("%Y-%m-%dT%H:%M:%S"),
+        "posted_date": posted_date,
         "end_date": end_date,
     }
 

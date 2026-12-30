@@ -1,12 +1,23 @@
 {
-  "updated_at": "2026-12-30T05:38:17",
-  "count": 171,
+  "updated_at": "2026-12-30T14:49:25",
+  "count": 20,
+  "failures": [],
   "jobs": [
     {
       "id": "job_4b9c9c7957b5b20d",
       "company": "한화",
       "title": "[한화세미텍] 재무 담당 채용 (대리급)",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20329",
+      "posted_date": "2026-12-29T09:00:00",
+      "end_date": "2027-01-11T23:59:00",
+      "source_id": "20329"
+    },
+    {
+      "id": "job_9359f375ee5a55b7",
+      "source_id": "20328",
+      "company": "한화",
+      "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
+      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20328",
       "posted_date": "2026-12-29T09:00:00",
       "end_date": "2027-01-11T23:59:00"
     },
@@ -16,7 +27,8 @@
       "title": "[SK plasma] SK플라즈마 관리회계 경력 구성원 모집",
       "url": "https://www.skcareers.com/Recruit/Detail/R262820",
       "posted_date": "2026-12-24T00:00:00",
-      "end_date": "2027-01-03T23:59:59"
+      "end_date": "2027-01-03T23:59:59",
+      "source_id": "R262820"
     },
     {
       "id": "job_ac2ae262465494a5",
@@ -24,7 +36,8 @@
       "title": "[SK square] SK스퀘어 경영기획 경력직 모집 공고",
       "url": "https://www.skcareers.com/Recruit/Detail/R262801",
       "posted_date": "2026-12-23T00:00:00",
-      "end_date": "2027-01-06T23:59:59"
+      "end_date": "2027-01-06T23:59:59",
+      "source_id": "R262801"
     },
     {
       "id": "job_334219dca1843736",
@@ -32,7 +45,8 @@
       "title": "[SK bioscience] 재무회계 결산 지원 경력사원 채용",
       "url": "https://www.skcareers.com/Recruit/Detail/R262787",
       "posted_date": "2026-12-22T00:00:00",
-      "end_date": "2027-01-04T23:59:59"
+      "end_date": "2027-01-04T23:59:59",
+      "source_id": "R262787"
     },
     {
       "id": "job_7a430735ac0ede05",
@@ -48,7 +62,8 @@
       "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/SHE 영역 DT 프로젝트 전문가 영입",
       "url": "https://www.skcareers.com/Recruit/Detail/R262763",
       "posted_date": "2026-12-18T00:00:00",
-      "end_date": "2027-01-28T23:59:59"
+      "end_date": "2027-01-28T23:59:59",
+      "source_id": "R262763"
     },
     {
       "id": "job_3b2cf31cde300c9a",
@@ -56,7 +71,8 @@
       "title": "[SK inc.(AX)] 반도체 영역 중심 제조 MIS(경영정보시스템)/ Legacy, AI Application 운영 전문가 영입",
       "url": "https://www.skcareers.com/Recruit/Detail/R262764",
       "posted_date": "2026-12-18T00:00:00",
-      "end_date": "2027-01-28T23:59:59"
+      "end_date": "2027-01-28T23:59:59",
+      "source_id": "R262764"
     },
     {
       "id": "job_7a440430327ab358",
@@ -67,52 +83,13 @@
       "end_date": "2026-12-29T23:59:59"
     },
     {
-      "id": "job_1c3fff8d1c92c035",
-      "company": "SK",
-      "title": "[SK square] [계약직]SK스퀘어 경영지원/서무 업무 담당자",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262721",
-      "posted_date": "2026-12-14T00:00:00",
-      "end_date": "2026-12-21T23:59:59"
-    },
-    {
-      "id": "job_6fdfcae5ac19b9cd",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 강남영업추진팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002501",
-      "posted_date": "2026-12-09T10:29:10",
-      "end_date": "2026-12-13T23:00:00"
-    },
-    {
       "id": "job_7a7a7bec0223da80",
       "company": "LG",
       "title": "[비즈테크아이] 경영관리실 기획,구매,재무 모집 (경력/신입)",
       "url": "https://careers.lg.com/apply/detail?id=1002493",
       "posted_date": "2026-12-08T10:24:08",
-      "end_date": "2026-12-31T18:00:00"
-    },
-    {
-      "id": "job_c2fad75ba30c05b0",
-      "company": "한화",
-      "title": "[한화자산운용] 경력직 채용_재무팀",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20276",
-      "posted_date": "2026-12-07T14:50:00",
-      "end_date": "2026-12-10T17:00:00"
-    },
-    {
-      "id": "job_03b702d8aa62de18",
-      "company": "LG",
-      "title": "[LG생활건강] [코카콜라음료] 경영기획 신입 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002481",
-      "posted_date": "2026-12-07T07:09:31",
-      "end_date": "2026-12-16T23:00:00"
-    },
-    {
-      "id": "job_25d25a230a4a4769",
-      "company": "LG",
-      "title": "[LG생활건강] [코카콜라음료] 기획관리/재경 경력직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002485",
-      "posted_date": "2026-12-07T07:09:31",
-      "end_date": "2026-12-16T23:00:00"
+      "end_date": "2026-12-31T18:00:00",
+      "source_id": "1002493"
     },
     {
       "id": "job_4b32403be327d86f",
@@ -123,206 +100,6 @@
       "end_date": "2026-12-31T18:00:00"
     },
     {
-      "id": "job_f0b48a940bc7d221",
-      "company": "네이버",
-      "title": "[NAVER WEBTOON] [네이버웹툰] IFRS 별도회계 담당 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005784",
-      "posted_date": "2026-12-02T10:00:00",
-      "end_date": "2026-12-13T23:59:00"
-    },
-    {
-      "id": "job_d4430de1d3b330e4",
-      "company": "삼성",
-      "title": "[삼성생명] 경력사원 채용(플랫폼, 자산운용, CPC, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23547",
-      "posted_date": "2026-11-25T00:00:00",
-      "end_date": "2026-12-07T23:59:59"
-    },
-    {
-      "id": "job_984c7ba6a86724e0",
-      "company": "한화",
-      "title": "[한화자산운용] 경력직 채용_펀드회계팀",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20231",
-      "posted_date": "2026-11-20T11:10:00",
-      "end_date": "2026-11-30T15:00:00"
-    },
-    {
-      "id": "job_3df59b3de619ae8e",
-      "company": "SK",
-      "title": "[SK bioscience] Corportate Planning (경영기획) 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262513",
-      "posted_date": "2026-11-17T00:00:00",
-      "end_date": "2026-11-30T23:59:59"
-    },
-    {
-      "id": "job_04c0f1df6be17240",
-      "company": "SK",
-      "title": "[SK bioscience] Corporate Planning (경영기획) 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262513",
-      "posted_date": "2026-11-17T00:00:00",
-      "end_date": "2026-11-30T23:59:59"
-    },
-    {
-      "id": "job_48c40c49b7bc0ad5",
-      "company": "삼성",
-      "title": "[삼성화재] 경력사원 채용(AI, IT, 경영기획, 경영지원, 상품/계리, 언더라이팅, 손해사정, 방재연구)",
-      "url": "https://www.samsungcareers.com/hr/?no=23492",
-      "posted_date": "2026-11-13T00:00:00",
-      "end_date": "2026-11-23T23:59:59"
-    },
-    {
-      "id": "job_b8757f6bdd269618",
-      "company": "현대차",
-      "title": "[현대차] 회계관리",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=424",
-      "posted_date": "2026-11-12T00:00:00",
-      "end_date": "2026-11-30T23:59:59"
-    },
-    {
-      "id": "job_ba33c0a82546c836",
-      "company": "현대차",
-      "title": "[현대차] 글로벌 경영체계 운영",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=428",
-      "posted_date": "2026-11-12T00:00:00",
-      "end_date": "2026-11-30T23:59:59"
-    },
-    {
-      "id": "job_8199df5366b7a589",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 경인도매영업팀 전산/회계지원 및 사무보조 계약직  채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002384",
-      "posted_date": "2026-11-10T06:39:34",
-      "end_date": "2026-11-15T23:00:00"
-    },
-    {
-      "id": "job_4529adad7e7f056b",
-      "company": "SK",
-      "title": "[SK D&D] [SK디앤디] 재무회계 담당 경력직 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262453",
-      "posted_date": "2026-11-10T00:00:00",
-      "end_date": "2026-12-10T23:59:59"
-    },
-    {
-      "id": "job_b8ffbf214104a566",
-      "company": "한화",
-      "title": "[한화세미텍] 2027년 상반기 경력사원 채용(R&D/QA/재무/구매)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20137",
-      "posted_date": "2026-11-09T00:00:00",
-      "end_date": "2026-11-22T23:59:00"
-    },
-    {
-      "id": "job_8e2ff0ea76bf038f",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영기획 분야 신입 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262370",
-      "posted_date": "2026-10-29T00:00:00",
-      "end_date": "2026-11-08T23:59:59"
-    },
-    {
-      "id": "job_f14964f3d7a4f092",
-      "company": "SK",
-      "title": "[SK plasma] SK플라즈마 관리회계 경력사원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262389",
-      "posted_date": "2026-10-29T00:00:00",
-      "end_date": "2026-11-08T23:59:59"
-    },
-    {
-      "id": "job_6773b4ff06efde4d",
-      "company": "한화",
-      "title": "[한화솔루션 전략/운영부문] 한화솔루션 재무실 금융팀 경력채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20067",
-      "posted_date": "2026-10-27T14:00:00",
-      "end_date": "2026-11-10T10:00:00"
-    },
-    {
-      "id": "job_73a82b5056afce49",
-      "company": "한화",
-      "title": "[한화솔루션 전략/운영부문] 한화솔루션 재무실 세무회계팀 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20068",
-      "posted_date": "2026-10-27T14:00:00",
-      "end_date": "2026-11-10T17:00:00"
-    },
-    {
-      "id": "job_b42db2975eff2706",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 전환형 인턴] 국내사업 - 판매/마케팅/상품/경영지원/서비스기술",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N3&recuCls=21",
-      "posted_date": "2026-10-23T00:00:00",
-      "end_date": "2026-11-04T23:59:59"
-    },
-    {
-      "id": "job_8fbdd8458b89e132",
-      "company": "한화",
-      "title": "[한화생명] 경영기획팀 '국내외 CSR 기획 및 운영' 경력채용(대리~과장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=20014",
-      "posted_date": "2026-10-22T15:00:00",
-      "end_date": "2026-11-04T15:00:00"
-    },
-    {
-      "id": "job_2251eebebfb2a16d",
-      "company": "SK",
-      "title": "[SK eternix] SK이터닉스 세무 담당 경력사원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262303",
-      "posted_date": "2026-10-21T00:00:00",
-      "end_date": "2026-11-01T23:59:59"
-    },
-    {
-      "id": "job_61613fc78bd84ee9",
-      "company": "SK",
-      "title": "[SK eternix] SK이터닉스 회계 담당 경력사원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262282",
-      "posted_date": "2026-10-20T00:00:00",
-      "end_date": "2026-11-01T23:59:59"
-    },
-    {
-      "id": "job_03d68b58c779d8ae",
-      "company": "현대차",
-      "title": "[현대차] [계약직] 경영연구 사무운영보조 (장애인 제한경쟁)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N5&recuCls=241",
-      "posted_date": "2026-10-19T00:00:00",
-      "end_date": "2026-11-02T23:59:59"
-    },
-    {
-      "id": "job_6277e7108ae6d174",
-      "company": "LG",
-      "title": "[HSAD] 2026년 하반기 회계 신입사원 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002314",
-      "posted_date": "2026-10-17T03:41:18",
-      "end_date": "2026-11-01T23:00:00"
-    },
-    {
-      "id": "job_4cac4e5d46c5af7c",
-      "company": "네이버",
-      "title": "[NAVER Cloud] 재무기획 및 경영관리 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005589",
-      "posted_date": "2026-10-16T10:00:00",
-      "end_date": "2026-10-25T23:59:00"
-    },
-    {
-      "id": "job_a793aaa806e75bd8",
-      "company": "네이버",
-      "title": "[NAVER Cloud] 회계/세무 담당자 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005588",
-      "posted_date": "2026-10-16T10:00:00",
-      "end_date": "2026-10-25T23:59:00"
-    },
-    {
-      "id": "job_9f2c4e7630f01de8",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 전남소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002309",
-      "posted_date": "2026-10-16T03:51:34",
-      "end_date": "2026-10-21T23:00:00"
-    },
-    {
-      "id": "job_cd725102f57cfbe5",
-      "company": "LG",
-      "title": "[LG글로벌전략개발원] [LG경영개발원/글로벌전략개발원]  대외·정책 협력 경력직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002310",
-      "posted_date": "2026-10-16T03:51:34",
-      "end_date": "2026-10-28T23:00:00"
-    },
-    {
       "id": "job_2e085254c545ce0e",
       "company": "LG",
       "title": "[비즈테크아이] 경영기획 담당자 모집 (경력)",
@@ -331,52 +108,13 @@
       "end_date": "2026-12-31T17:00:00"
     },
     {
-      "id": "job_ed5210a7d5d0d4c7",
-      "company": "SK",
-      "title": "[SK signet] 경영관리(예산·손익관리) 담당자 채용 (경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262231",
-      "posted_date": "2026-10-14T00:00:00",
-      "end_date": "2026-12-14T23:59:59"
-    },
-    {
-      "id": "job_22ab7fa8483ea38d",
-      "company": "SK",
-      "title": "[SK chemicals(LS)] [SK케미칼] 청주공장 원가회계 담당자 경력 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262246",
-      "posted_date": "2026-10-14T00:00:00",
-      "end_date": "2026-11-01T23:59:59"
-    },
-    {
-      "id": "job_609ecba1a95d9d41",
-      "company": "SK",
-      "title": "[SK picglobal] SK피아이씨글로벌 회계(세무/재무) 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262214",
-      "posted_date": "2026-10-13T00:00:00",
-      "end_date": "2026-11-05T23:59:59"
-    },
-    {
-      "id": "job_d1df274c3914e55a",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 충북소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002271",
-      "posted_date": "2026-10-08T05:19:15",
-      "end_date": "2026-10-13T23:00:00"
-    },
-    {
-      "id": "job_11a04f0d29b3fada",
-      "company": "현대차",
-      "title": "[현대차] 경영층 통번역사",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=369",
-      "posted_date": "2026-10-08T00:00:00",
-      "end_date": "2026-10-29T23:59:59"
-    },
-    {
       "id": "job_e24ecba32acf0b1c",
       "company": "한화",
       "title": "[한화오션(주)] [경영지원] 인사노무 관리(공인노무사) 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19937",
       "posted_date": "2026-10-07T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19937"
     },
     {
       "id": "job_9daba0c867211cdd",
@@ -384,127 +122,8 @@
       "title": "[한화오션(주)] [경영지원] 인사행정 지원 사무직 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19936",
       "posted_date": "2026-10-07T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_8fc0494dcfc2dcfc",
-      "company": "LG",
-      "title": "[D&O] [본사] 재경부문 세무 신입사원 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002254",
-      "posted_date": "2026-10-03T04:34:12",
-      "end_date": "2026-10-15T17:00:00"
-    },
-    {
-      "id": "job_1492a7ab07da5bff",
-      "company": "삼성",
-      "title": "[삼성생명] 경력사원 채용(AX/PI, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=23284",
-      "posted_date": "2026-10-02T00:00:00",
-      "end_date": "2026-10-12T23:59:59"
-    },
-    {
-      "id": "job_23dfee050a4f82d1",
-      "company": "한화",
-      "title": "[한화시스템/방산] 한화시스템 관리회계 담당 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19893",
-      "posted_date": "2026-10-02T00:00:00",
-      "end_date": "2026-10-18T23:59:00"
-    },
-    {
-      "id": "job_883bc0579a98ce3c",
-      "company": "한화",
-      "title": "(주)한화 전략부문 회계(재무회계/원가회계) 경력직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19870",
-      "posted_date": "2026-09-28T11:00:00",
-      "end_date": "2026-10-11T23:59:00"
-    },
-    {
-      "id": "job_632858d1e24d2550",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] 경영지원 (AutoLand광명)",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=205",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_3986446ec1d88bda",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] IT Project Manager - 그룹웨어/경영지원",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=204",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_8d700e09fb06768e",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] Process Improvement - 관리회계",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=203",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_2ef1953662c287f4",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] 재무 실적 종합 분석",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=196",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_42a09989637d1d18",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] 회계",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=161",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_fa993969ac9e7a06",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] 완성차 사업 경영기획",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=213",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_5de064cf783623ed",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 경력] 군수차량 제조원가 및 재무프로세스 실무",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N2&recuCls=221",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-07T23:59:59"
-    },
-    {
-      "id": "job_8b62c8eadc7c0ce8",
-      "company": "한화",
-      "title": "[재단법인 한화문화재단] 경영지원(자금,경리) 담당자 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19864",
-      "posted_date": "2026-09-23T00:00:00",
-      "end_date": "2026-10-05T23:59:00"
-    },
-    {
-      "id": "job_039f84f3ccf4f94b",
-      "company": "SK",
-      "title": "[SK biotek] [경력] SK바이오텍 원가회계∙구분회계 담당자 경력사원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262031",
-      "posted_date": "2026-09-18T00:00:00",
-      "end_date": "2026-10-05T23:59:59"
-    },
-    {
-      "id": "job_72e0129e8145c536",
-      "company": "SK",
-      "title": "[SK bioscience] Management Accounting(관리회계/경영분석) 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262039",
-      "posted_date": "2026-09-18T00:00:00",
-      "end_date": "2026-10-08T23:59:59"
-    },
-    {
-      "id": "job_7526fbd47cd58c88",
-      "company": "삼성",
-      "title": "[제일기획] 경력사원 채용(데이터, 디지털, 경영지원)",
-      "url": "https://www.samsungcareers.com/hr/?no=22861",
-      "posted_date": "2026-09-17T00:00:00",
-      "end_date": "2026-09-23T23:59:59"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19936"
     },
     {
       "id": "job_f3eec4bae2019b4f",
@@ -515,828 +134,13 @@
       "end_date": "2026-12-31T23:59:59"
     },
     {
-      "id": "job_fdd7b51cbabea29b",
-      "company": "LG",
-      "title": "[LG경영연구원] 정보보안담당(보안기획·거버넌스)  경력 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002209",
-      "posted_date": "2026-09-15T04:08:51",
-      "end_date": "2026-09-27T23:00:00"
-    },
-    {
-      "id": "job_aef572f7e94adf39",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 신입] 경영지원 (AutoLand광명)",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N1&recuCls=82",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-29T23:59:59"
-    },
-    {
-      "id": "job_ffa2ee99cd2375ff",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 신입] 경영지원 (AutoLand화성)",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N1&recuCls=99",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-29T23:59:59"
-    },
-    {
-      "id": "job_6787be2c22bbcb13",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 신입] 경영지원 (본사)",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N1&recuCls=97",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-29T23:59:59"
-    },
-    {
-      "id": "job_1d30b98d76d520ce",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 신입] 국내사업 - 판매/마케팅/상품/경영지원",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N1&recuCls=90",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-29T23:59:59"
-    },
-    {
-      "id": "job_a6aca0d801227109",
-      "company": "기아차",
-      "title": "[기아차] [26년 하반기 신입] 재경",
-      "url": "https://career.kia.com/apply/applyView.kc?recuYy=2026&recuType=N1&recuCls=65",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-29T23:59:59"
-    },
-    {
-      "id": "job_4b7d94aee99a2f47",
-      "company": "SK",
-      "title": "[SK plasma] SK플라즈마 재무팀 경력 구성원 채용 건",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261996",
-      "posted_date": "2026-09-15T00:00:00",
-      "end_date": "2026-09-27T23:59:59"
-    },
-    {
-      "id": "job_dc5db6421ba9802b",
-      "company": "한화",
-      "title": "2026 하반기 한화손보 신입사원 채용 - 경영지원",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19699",
-      "posted_date": "2026-09-10T11:00:00",
-      "end_date": "2026-09-28T15:00:00"
-    },
-    {
-      "id": "job_9fefde2fb131d0c9",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 금융모바일영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002188",
-      "posted_date": "2026-09-10T03:54:03",
-      "end_date": "2026-09-15T23:00:00"
-    },
-    {
-      "id": "job_1b13f205c2c9a3ba",
-      "company": "한화",
-      "title": "[한화생명] 사무직 채용(경리, 회계, 사무지원)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19731",
-      "posted_date": "2026-09-10T00:00:00",
-      "end_date": "2026-09-23T15:00:00"
-    },
-    {
-      "id": "job_42e37af8a06b4f2c",
-      "company": "SK",
-      "title": "[SK biopharmaceuticals] 경영기획 경력 구성원 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261954",
-      "posted_date": "2026-09-09T00:00:00",
-      "end_date": "2026-09-27T23:59:59"
-    },
-    {
-      "id": "job_bf650e9ee334274e",
-      "company": "SK",
-      "title": "[SK telecom] 회계 및 서무 지원 담당자",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261923",
-      "posted_date": "2026-09-08T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_e47e2bc765b91ef8",
-      "company": "LG",
-      "title": "[LG전자] [ES사업본부] 어플라이드 사업 전략기획 / 경영전략",
-      "url": "https://careers.lg.com/apply/detail?id=1002168",
-      "posted_date": "2026-09-06T03:46:09",
-      "end_date": "2026-09-20T18:00:00"
-    },
-    {
-      "id": "job_ed45807abea36158",
-      "company": "한화",
-      "title": "[한화자산운용] 신입/경력직 채용_재무팀",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19687",
-      "posted_date": "2026-09-04T14:30:00",
-      "end_date": "2026-09-18T15:00:00"
-    },
-    {
-      "id": "job_13c0b67d861b9c66",
-      "company": "SK",
-      "title": "[SK chemicals(LS)] 청주공장 회계 계약직 채용 (신입/경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261914",
-      "posted_date": "2026-09-04T00:00:00",
-      "end_date": "2026-09-13T23:59:59"
-    },
-    {
-      "id": "job_83ababe94014a214",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 수원소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002162",
-      "posted_date": "2026-09-03T03:42:20",
-      "end_date": "2026-09-08T23:00:00"
-    },
-    {
-      "id": "job_b810ce535b8a9092",
-      "company": "LG",
-      "title": "[LG경영연구원] 노동정책 · 노사관계 연구 및 인사관리 컨설팅",
-      "url": "https://careers.lg.com/apply/detail?id=1002143",
-      "posted_date": "2026-09-02T03:43:51",
-      "end_date": "2026-09-14T23:00:00"
-    },
-    {
-      "id": "job_0503ffd4542b2ae2",
-      "company": "한화",
-      "title": "[한화솔루션 전략/운영부문] 26년 하반기 한화솔루션 재무 신입사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19607",
-      "posted_date": "2026-09-01T00:00:00",
-      "end_date": "2026-09-27T23:00:00"
-    },
-    {
-      "id": "job_fc839e9117f28645",
-      "company": "SK",
-      "title": "[Narae Energy Service] (O&M) 경영지원실 HR팀 장애인 사원 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261837",
-      "posted_date": "2026-08-31T00:00:00",
-      "end_date": "2026-09-06T23:59:59"
-    },
-    {
-      "id": "job_449005ae4938dd9d",
-      "company": "한화",
-      "title": "[한화생명] 재무계리·리스크관리 전문인력 (차장~부장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19642",
-      "posted_date": "2026-08-28T15:00:00",
-      "end_date": "2026-09-11T15:00:00"
-    },
-    {
       "id": "job_63f86bdd7f879982",
       "company": "한화",
       "title": "[한화오션(주)] [경영지원] 노사관리/운영 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19935",
       "posted_date": "2026-08-28T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
-    },
-    {
-      "id": "job_dfeac25149305741",
-      "company": "현대차",
-      "title": "[현대차] R&D 기술경영",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=170",
-      "posted_date": "2026-08-26T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_f290a4249750cccd",
-      "company": "현대차",
-      "title": "[현대차] R&D 경영지원",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=171",
-      "posted_date": "2026-08-26T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_1adec1ea65264f87",
-      "company": "현대차",
-      "title": "[현대차] 재경 (전주공장)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=125",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_4a0525651ed73d62",
-      "company": "현대차",
-      "title": "[현대차] 재경 (울산공장)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=120",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_3dc1a50f7d36561a",
-      "company": "현대차",
-      "title": "[현대차] 재경 (남양연구소)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=122",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_bfc80840a4633ed4",
-      "company": "현대차",
-      "title": "[현대차] 재경",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=118",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_a018dff48a860e70",
-      "company": "현대차",
-      "title": "[현대차] 국내생산 경영지원 (울산공장)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=138",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_b14e959fcddcf956",
-      "company": "현대차",
-      "title": "[현대차] 국내생산 경영지원 (아산공장)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=127",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_87e3c5fb094c007a",
-      "company": "현대차",
-      "title": "[현대차] [장애인 신입 특별채용] 재경 (전주공장)",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=142",
-      "posted_date": "2026-08-25T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_4862f6a01d779f63",
-      "company": "현대차",
-      "title": "[현대차] 경영전략",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=96",
-      "posted_date": "2026-08-24T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_d76b49aaddc845be",
-      "company": "현대차",
-      "title": "[현대차] 경영연구",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=95",
-      "posted_date": "2026-08-24T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_7ab9e0ed396654b8",
-      "company": "현대차",
-      "title": "[현대차] [장애인 신입 특별채용] 경영전략",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N1&recuCls=100",
-      "posted_date": "2026-08-24T00:00:00",
-      "end_date": "2026-09-14T23:59:59"
-    },
-    {
-      "id": "job_10c119b285e98c41",
-      "company": "LG",
-      "title": "[LG유플러스] [CFO/CRO] 재무회계 담당자 경력채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002100",
-      "posted_date": "2026-08-22T01:24:38",
-      "end_date": "2026-08-30T23:00:00"
-    },
-    {
-      "id": "job_8b0125ac62d8b2ff",
-      "company": "SK",
-      "title": "[D&D Property Solution] 디앤디프라퍼티솔루션 재무Part  구성원 모집의 건",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261816",
-      "posted_date": "2026-08-19T00:00:00",
-      "end_date": "2026-08-26T23:59:59"
-    },
-    {
-      "id": "job_2adbf33a97a0fc2f",
-      "company": "한화",
-      "title": "(주)한화 전략부문 원가회계(건설원가) 경력직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19488",
-      "posted_date": "2026-08-14T10:00:00",
-      "end_date": "2026-08-27T23:59:00"
-    },
-    {
-      "id": "job_e904253e5a61dddb",
-      "company": "한화",
-      "title": "(주)한화 전략부문 재무회계 계약직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19487",
-      "posted_date": "2026-08-14T10:00:00",
-      "end_date": "2026-08-27T23:59:00"
-    },
-    {
-      "id": "job_98932dcefef44f60",
-      "company": "한화",
-      "title": "[한화투자증권] 경영기획팀 경력직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19486",
-      "posted_date": "2026-08-13T17:00:00",
-      "end_date": "2026-08-26T23:59:00"
-    },
-    {
-      "id": "job_fc60de863402b2cf",
-      "company": "한화",
-      "title": "[한화시스템/ICT] SAP CO(관리회계/원가) 운영/개발 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19477",
-      "posted_date": "2026-08-13T15:00:00",
-      "end_date": "2026-08-23T23:59:00"
-    },
-    {
-      "id": "job_53f9222a3f58b64d",
-      "company": "SK",
-      "title": "[SK ons] 2026 회계/전표 및 사무보조 계약직 채용 공고",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261758",
-      "posted_date": "2026-08-11T00:00:00",
-      "end_date": "2026-08-13T23:59:59"
-    },
-    {
-      "id": "job_f7da0601b23419b1",
-      "company": "LG",
-      "title": "[LG경영연구원] 2026년 신입연구원 채용(석사/학사)",
-      "url": "https://careers.lg.com/apply/detail?id=1002047",
-      "posted_date": "2026-08-10T02:04:43",
-      "end_date": "2026-09-06T23:00:00"
-    },
-    {
-      "id": "job_f2f81e7abb21926d",
-      "company": "SK",
-      "title": "[Hyverse Corporation] 재무관리 매니저 채용 (경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261755",
-      "posted_date": "2026-08-10T00:00:00",
-      "end_date": "2026-08-21T23:59:59"
-    },
-    {
-      "id": "job_89caa2881e60d8b6",
-      "company": "SK",
-      "title": "[SK hyper] 사무 및 경영지원 Staff(계약직) 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261751",
-      "posted_date": "2026-08-10T00:00:00",
-      "end_date": "2026-08-19T23:59:59"
-    },
-    {
-      "id": "job_652d0055d78dc731",
-      "company": "한화",
-      "title": "[재단법인 한화문화재단] 경영지원(경리∙비서) 담당자 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19435",
-      "posted_date": "2026-08-07T00:00:00",
-      "end_date": "2026-08-20T15:00:00"
-    },
-    {
-      "id": "job_3c1e1b1ca1101cce",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 충남소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002041",
-      "posted_date": "2026-08-05T02:48:42",
-      "end_date": "2026-08-10T23:00:00"
-    },
-    {
-      "id": "job_eddb4ae9afc4ecc7",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 공공모바일영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1002028",
-      "posted_date": "2026-08-04T02:51:40",
-      "end_date": "2026-08-09T23:00:00"
-    },
-    {
-      "id": "job_ef7674fab1399bb3",
-      "company": "삼성",
-      "title": "[삼성생명] 경력사원 채용(플랫폼, 자산, 기획, 경영지원, CISO)",
-      "url": "https://www.samsungcareers.com/hr/?no=22755",
-      "posted_date": "2026-08-03T00:00:00",
-      "end_date": "2026-08-19T23:59:59"
-    },
-    {
-      "id": "job_e86a8ecfe9659ebb",
-      "company": "SK",
-      "title": "[SK biopharmaceuticals] 경영지원 인턴 구성원 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261701",
-      "posted_date": "2026-07-31T00:00:00",
-      "end_date": "2026-08-16T23:59:59"
-    },
-    {
-      "id": "job_012f4702e8b1d772",
-      "company": "SK",
-      "title": "[IGE] [아이지이] 세무회계 경력 구성원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261704",
-      "posted_date": "2026-07-31T00:00:00",
-      "end_date": "2026-08-09T23:59:59"
-    },
-    {
-      "id": "job_370c2e479e4d3797",
-      "company": "SK",
-      "title": "[EnSolve Co.,Ltd] [엔솔브] 경영지원(일반) 경력 구성원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261710",
-      "posted_date": "2026-07-31T00:00:00",
-      "end_date": "2026-08-11T23:59:59"
-    },
-    {
-      "id": "job_4de0935ff3c87dab",
-      "company": "SK",
-      "title": "[SK chemicals(LS)] [SK케미칼] Pharma사업 관리회계 담당자 신입 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261705",
-      "posted_date": "2026-07-31T00:00:00",
-      "end_date": "2026-08-17T23:59:59"
-    },
-    {
-      "id": "job_18ac7131e4d576d7",
-      "company": "한화",
-      "title": "한화커넥트 재경 신입/경력직 모집  (보훈대상자 우대)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19377",
-      "posted_date": "2026-07-27T17:00:00",
-      "end_date": "2026-08-05T15:00:00"
-    },
-    {
-      "id": "job_22b375542ff0a6d1",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영기획 신입 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261643",
-      "posted_date": "2026-07-27T00:00:00",
-      "end_date": "2026-08-09T23:59:59"
-    },
-    {
-      "id": "job_a13f451b3b208b99",
-      "company": "LG",
-      "title": "[LG CNS] 경영관리/재경 분야 Staff 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1001968",
-      "posted_date": "2026-07-25T02:56:13",
-      "end_date": "2026-07-31T23:00:00"
-    },
-    {
-      "id": "job_e2bbfda11942d5a6",
-      "company": "네이버",
-      "title": "[NAVER WEBTOON] [네이버웹툰] 미국세무 담당 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005211",
-      "posted_date": "2026-07-24T10:00:00",
-      "end_date": "2026-08-17T23:59:00"
-    },
-    {
-      "id": "job_d2723abd667c6e28",
-      "company": "삼성",
-      "title": "[제일기획] 경력사원 채용(국내 비즈니스, BX, 경영지원)",
-      "url": "https://www.samsungcareers.com/hr/?no=22722",
-      "posted_date": "2026-07-22T00:00:00",
-      "end_date": "2026-07-29T23:59:59"
-    },
-    {
-      "id": "job_18de121ac2ca91f9",
-      "company": "SK",
-      "title": "[SK bioscience] 내부회계 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261614",
-      "posted_date": "2026-07-22T00:00:00",
-      "end_date": "2026-07-31T23:59:59"
-    },
-    {
-      "id": "job_2acde5ac15c98ded",
-      "company": "LG",
-      "title": "[LG경영연구원] 2026년 하반기 RA(Research Assistant) 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001975",
-      "posted_date": "2026-07-21T03:13:04",
-      "end_date": "2026-08-02T23:00:00"
-    },
-    {
-      "id": "job_2cc1cb31b2a163e1",
-      "company": "LG",
-      "title": "[LG경영연구원] 2026년 하반기 AI 전문 RA(Research Assistant) 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001976",
-      "posted_date": "2026-07-21T03:13:04",
-      "end_date": "2026-08-02T23:00:00"
-    },
-    {
-      "id": "job_d53e1de00bb3e80a",
-      "company": "LG",
-      "title": "[LG CNS] 경영관리/재경 Staff 모집 (경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1001968",
-      "posted_date": "2026-07-17T02:55:20",
-      "end_date": "2026-07-31T23:00:00"
-    },
-    {
-      "id": "job_898ecb5394707de6",
-      "company": "SK",
-      "title": "[SK bioscience] 원가회계 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261575",
-      "posted_date": "2026-07-16T00:00:00",
-      "end_date": "2026-07-22T23:59:59"
-    },
-    {
-      "id": "job_3007f78776eb4cc0",
-      "company": "SK",
-      "title": "[SK bioscience] 원가회계 신입사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261595",
-      "posted_date": "2026-07-16T00:00:00",
-      "end_date": "2026-07-22T23:59:59"
-    },
-    {
-      "id": "job_678fb2e705804bf8",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 경수도매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001962",
-      "posted_date": "2026-07-15T02:46:28",
-      "end_date": "2026-07-21T23:00:00"
-    },
-    {
-      "id": "job_23c487ad6dda0cd3",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 서부소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001955",
-      "posted_date": "2026-07-14T02:47:52",
-      "end_date": "2026-07-20T23:00:00"
-    },
-    {
-      "id": "job_6c67bdfbfc2924dc",
-      "company": "한화",
-      "title": "[한화생명] 경영전략실 '금융부문 M&A 및 전략 수립' 전문인력 경력채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19221",
-      "posted_date": "2026-07-13T16:00:00",
-      "end_date": "2026-07-29T15:00:00"
-    },
-    {
-      "id": "job_0b4ef2feda7bd172",
-      "company": "LG",
-      "title": "[LG CNS] 경영지원팀(부동산/사무공간관리) 모집(경력)",
-      "url": "https://careers.lg.com/apply/detail?id=1001604",
-      "posted_date": "2026-07-13T03:24:39",
-      "end_date": "2026-07-17T18:00:00"
-    },
-    {
-      "id": "job_66c98f8dfa06d3ce",
-      "company": "현대차",
-      "title": "[현대차] [ICT] IT Project Manager - 경영지원시스템",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=286",
-      "posted_date": "2026-07-13T00:00:00",
-      "end_date": "2026-07-29T23:59:59"
-    },
-    {
-      "id": "job_3e33075abf411a72",
-      "company": "한화",
-      "title": "[한화세미텍] 재무 담당 채용 (과~차장급)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18750",
-      "posted_date": "2026-07-10T11:00:00",
-      "end_date": "2026-07-31T23:59:00"
-    },
-    {
-      "id": "job_30808748cbb45ada",
-      "company": "SK",
-      "title": "[SK signet] 윤리경영 담당(경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261539",
-      "posted_date": "2026-07-10T00:00:00",
-      "end_date": "2026-09-10T23:59:59"
-    },
-    {
-      "id": "job_9d313150392fa8a9",
-      "company": "SK",
-      "title": "[SK signet] 회계/세무 담당(경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261541",
-      "posted_date": "2026-07-10T00:00:00",
-      "end_date": "2026-10-10T23:59:59"
-    },
-    {
-      "id": "job_6dd16dc07fa55881",
-      "company": "현대차",
-      "title": "[현대차] 재경 손익 관리",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=271",
-      "posted_date": "2026-07-10T00:00:00",
-      "end_date": "2026-07-29T23:59:59"
-    },
-    {
-      "id": "job_caa820af353346d6",
-      "company": "SK",
-      "title": "[SK siltron] SK실트론 지속경영(ESG) 환경 Part 경력 수시 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261501",
-      "posted_date": "2026-07-07T00:00:00",
-      "end_date": "2026-07-19T23:59:59"
-    },
-    {
-      "id": "job_6356fe4abba40281",
-      "company": "SK",
-      "title": "[SK oceanplant] [SK오션플랜트] 경영기획 구성원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261525",
-      "posted_date": "2026-07-07T00:00:00",
-      "end_date": "2026-07-19T23:59:59"
-    },
-    {
-      "id": "job_a160633ba711bbde",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영기획 Junior 경력 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261506",
-      "posted_date": "2026-07-06T00:00:00",
-      "end_date": "2026-07-26T23:59:59"
-    },
-    {
-      "id": "job_8c97fb6da3dca866",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 대구소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001909",
-      "posted_date": "2026-07-03T10:15:47",
-      "end_date": "2026-07-09T23:00:00"
-    },
-    {
-      "id": "job_9d888baada24e515",
-      "company": "네이버",
-      "title": "[NAVER WEBTOON] [네이버웹툰] 재무회계 (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005102",
-      "posted_date": "2026-07-03T10:00:00",
-      "end_date": "2026-07-26T23:59:00"
-    },
-    {
-      "id": "job_dc5135a7604b0eb2",
-      "company": "SK",
-      "title": "[SK oceanplant] [SK오션플랜트] 재무지원 구성원 모집",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261496",
-      "posted_date": "2026-07-03T00:00:00",
-      "end_date": "2026-07-12T23:59:59"
-    },
-    {
-      "id": "job_78ef5fd6553ce1ff",
-      "company": "LG",
-      "title": "[하이텔레서비스] 재무결산 담당자 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001900",
-      "posted_date": "2026-07-02T10:19:33",
-      "end_date": "2026-07-16T23:00:00"
-    },
-    {
-      "id": "job_c657f0ce8ccd2a77",
-      "company": "SK",
-      "title": "[SK biopharmaceuticals] 세무(국제조세) 경력 구성원 영입",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261417",
-      "posted_date": "2026-06-23T00:00:00",
-      "end_date": "2026-07-07T23:59:59"
-    },
-    {
-      "id": "job_c4f774e28c143b33",
-      "company": "삼성",
-      "title": "[제일기획] 경력사원 채용(데이터, 스페이스 기획, 경영지원)",
-      "url": "https://www.samsungcareers.com/hr/?no=22542",
-      "posted_date": "2026-06-23T00:00:00",
-      "end_date": "2026-06-29T23:59:59"
-    },
-    {
-      "id": "job_f09de6c93d138536",
-      "company": "SK",
-      "title": "[SK picglobal] SK피아이씨글로벌 회계 경력사원 채용(원가/손익)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261410",
-      "posted_date": "2026-06-22T00:00:00",
-      "end_date": "2026-07-13T23:59:59"
-    },
-    {
-      "id": "job_3bec493e95a7db41",
-      "company": "한화",
-      "title": "[한화솔루션/전략부문] [재무실] 사무계약직 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19091",
-      "posted_date": "2026-06-19T15:14:00",
-      "end_date": "2026-06-29T12:00:00"
-    },
-    {
-      "id": "job_7d49d2802f7b3004",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영/사업전략 대졸 신입 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261403",
-      "posted_date": "2026-06-19T00:00:00",
-      "end_date": "2026-06-28T23:59:59"
-    },
-    {
-      "id": "job_57378687fab7c5b7",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 남부소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001841",
-      "posted_date": "2026-06-17T13:03:15",
-      "end_date": "2026-06-23T23:00:00"
-    },
-    {
-      "id": "job_dc679642cef42589",
-      "company": "네이버",
-      "title": "[NAVER] 경영관리 담당(FP&A) (경력)",
-      "url": "https://recruit.navercorp.com/rcrt/view.do?annoId=30005036",
-      "posted_date": "2026-06-17T12:00:00",
-      "end_date": "2026-06-30T10:00:00"
-    },
-    {
-      "id": "job_5ac58707595c67c4",
-      "company": "SK",
-      "title": "[SK telecom] 회계 및 서무 담당자",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261352",
-      "posted_date": "2026-06-15T00:00:00",
-      "end_date": "2026-06-21T23:59:59"
-    },
-    {
-      "id": "job_b9b6f71e80192fde",
-      "company": "SK",
-      "title": "[SK picglobal] SK피아이씨글로벌 재무/회계 경력사원 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261350",
-      "posted_date": "2026-06-15T00:00:00",
-      "end_date": "2026-07-01T23:59:59"
-    },
-    {
-      "id": "job_b98855d0d67d934d",
-      "company": "SK",
-      "title": "[SK picglobal] SK피아이씨글로벌 회계 경력사원 채용(세무/재무)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261350",
-      "posted_date": "2026-06-15T00:00:00",
-      "end_date": "2026-07-01T23:59:59"
-    },
-    {
-      "id": "job_2f4593f95b7e5834",
-      "company": "LG",
-      "title": "[LG유플러스] [Consumer부문] 인천소매영업팀 회계/정산 계약직 채용",
-      "url": "https://careers.lg.com/apply/detail?id=1001813",
-      "posted_date": "2026-06-11T13:05:46",
-      "end_date": "2026-06-17T23:00:00"
-    },
-    {
-      "id": "job_cf4d87bd03448730",
-      "company": "LG",
-      "title": "[TW바이오매스에너지]  재경부문 경력사원 모집",
-      "url": "https://careers.lg.com/apply/detail?id=1001810",
-      "posted_date": "2026-06-10T12:42:28",
-      "end_date": "2026-06-19T18:00:00"
-    },
-    {
-      "id": "job_6d3f4b9f1acdcd3e",
-      "company": "현대차",
-      "title": "[현대차] GBC 부동산 재무분석 및 지원업무",
-      "url": "https://talent.hyundai.com/apply/applyView.hc?recuYy=2026&recuType=N2&recuCls=250",
-      "posted_date": "2026-06-10T00:00:00",
-      "end_date": "2026-06-30T23:59:59"
-    },
-    {
-      "id": "job_44341970e6e416fd",
-      "company": "한화",
-      "title": "[한화첨단소재] 원가회계 경력사원 채용(해외주재원 후보)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18995",
-      "posted_date": "2026-06-09T10:00:00",
-      "end_date": "2026-06-21T23:50:00"
-    },
-    {
-      "id": "job_0fd5cae3df48aa58",
-      "company": "한화",
-      "title": "(주)한화 글로벌부문 사업개발(Finance/Technical/Business) 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18978",
-      "posted_date": "2026-06-05T10:00:00",
-      "end_date": "2026-06-18T17:00:00"
-    },
-    {
-      "id": "job_2595a3bb3557e6fb",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영전략 경력(리더급) 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261292",
-      "posted_date": "2026-06-05T00:00:00",
-      "end_date": "2026-06-14T23:59:59"
-    },
-    {
-      "id": "job_36055b88f60ebee0",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영/사업전략 경력 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261293",
-      "posted_date": "2026-06-05T00:00:00",
-      "end_date": "2026-06-14T23:59:59"
-    },
-    {
-      "id": "job_7942ec9f0510942d",
-      "company": "한화",
-      "title": "[한화컴파운드] 재무/회계 사무보조(계약직) 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18977",
-      "posted_date": "2026-06-05T00:00:00",
-      "end_date": "2026-06-21T23:59:00"
-    },
-    {
-      "id": "job_b6bb2908f3611f21",
-      "company": "한화",
-      "title": "[한화생명금융서비스] 세무사",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18926",
-      "posted_date": "2026-05-29T15:00:00",
-      "end_date": "2026-06-12T15:00:00"
-    },
-    {
-      "id": "job_3fb3b280403ee6c0",
-      "company": "SK",
-      "title": "[SK oceanplant] [SK오션플랜트] 윤리경영(내부감사) 담당 구성원 모집(신입/경력)",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261218",
-      "posted_date": "2026-05-28T00:00:00",
-      "end_date": "2026-06-07T23:59:59"
-    },
-    {
-      "id": "job_90a47110bdcc851b",
-      "company": "한화",
-      "title": "[한화시스템/방산] 한화시스템 전략기획실 경영기획 담당 경력사원 채용",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18878",
-      "posted_date": "2026-05-22T10:00:00",
-      "end_date": "2026-06-07T23:59:00"
-    },
-    {
-      "id": "job_245b5ba6dc134ae8",
-      "company": "SK",
-      "title": "[SK keyfoundry] SK키파운드리 경영기획 Junior Talent(경력) 채용",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261150",
-      "posted_date": "2026-05-20T00:00:00",
-      "end_date": "2026-06-14T23:59:59"
-    },
-    {
-      "id": "job_9090cc3d7f8f4765",
-      "company": "SK",
-      "title": "[Tmap Mobility] 재무 회계 결산 담당자",
-      "url": "https://www.skcareers.com/Recruit/Detail/R261054",
-      "posted_date": "2026-05-12T00:00:00",
-      "end_date": "2026-06-30T23:59:59"
-    },
-    {
-      "id": "job_9afec0e9ed101612",
-      "company": "한화",
-      "title": "[한화세미텍] 재무 담당 채용 (과~차장급, 추가접수中)",
-      "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=18750",
-      "posted_date": "2026-04-29T11:00:00",
-      "end_date": "2026-06-30T23:59:00"
-    },
-    {
-      "id": "job_ed62ad19a771d47a",
-      "company": "SK",
-      "title": "[Tmap Mobility] 재무 팀장",
-      "url": "https://www.skcareers.com/Recruit/Detail/R260951",
-      "posted_date": "2026-04-24T00:00:00",
-      "end_date": "2026-06-30T23:59:59"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19935"
     },
     {
       "id": "job_779b18a56d7d9ef1",
@@ -1344,7 +148,8 @@
       "title": "[한화오션(주)] [경영지원] 정보보호 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19956",
       "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19956"
     },
     {
       "id": "job_1e85a2caa4e85db2",
@@ -1352,7 +157,8 @@
       "title": "[한화오션(주)] [경영지원] 전략기획 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19955",
       "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19955"
     },
     {
       "id": "job_bb08b642943c7d4f",
@@ -1360,7 +166,8 @@
       "title": "[한화오션(주)] [경영지원] 국내법무팀장 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19954",
       "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19954"
     },
     {
       "id": "job_9fa3776d7f6e2de5",
@@ -1368,7 +175,8 @@
       "title": "[한화오션(주)] [경영지원] 법무(국제변호사) 경력사원 채용",
       "url": "https://www.hanwhain.com/portal/apply/recruit/detail?rtSeq=19952",
       "posted_date": "2026-01-01T00:00:00",
-      "end_date": "2026-12-31T23:59:00"
+      "end_date": "2026-12-31T23:59:00",
+      "source_id": "19952"
     }
   ]
 }
