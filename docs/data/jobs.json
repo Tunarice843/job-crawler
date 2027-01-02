@@ -1,12 +1,7 @@
 {
-  "updated_at": "2027-01-01T14:58:29",
-  "count": 19,
-  "failures": [
-    {
-      "company": "카카오",
-      "message": "채용 사이트에 접속하지 못했습니다"
-    }
-  ],
+  "updated_at": "2027-01-02T14:28:23",
+  "count": 18,
+  "failures": [],
   "jobs": [
     {
       "id": "job_4b9c9c7957b5b20d",
@@ -70,14 +65,6 @@
       "posted_date": "2026-12-18T00:00:00",
       "end_date": "2027-01-28T23:59:59",
       "source_id": "R262764"
-    },
-    {
-      "id": "job_7a440430327ab358",
-      "company": "SK",
-      "title": "[SK square] SK스퀘어 회계 경력직 모집 공고",
-      "url": "https://www.skcareers.com/Recruit/Detail/R262727",
-      "posted_date": "2026-12-15T00:00:00",
-      "end_date": "2026-12-29T23:59:59"
     },
     {
       "id": "job_7a7a7bec0223da80",
